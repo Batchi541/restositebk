@@ -1,0 +1,13 @@
+.card{
+     transition: 2s;
+     }
+.card:hover{
+      transform: scale(1.1);
+    }
+
+    /* Le logo */
+
+    .Logo1 {
+    height: 20px; 
+    width: auto;
+   }
